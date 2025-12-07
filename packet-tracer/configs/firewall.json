@@ -1,0 +1,18 @@
+{
+  "rules": [
+    {
+      "id": 1,
+      "action": "deny",
+      "protocol": "TCP",
+      "source": "10.0.0.0/24",
+      "destPort": { "from": 80, "to": 80 }
+    },
+    {
+      "id": 2,
+      "action": "allow",
+      "protocol": "ANY",
+      "source": "ANY",
+      "destPort": { "from": 1, "to": 65535 }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "records": [
+    { "type": "A", "name": "example.com", "ip": "192.168.1.10" },
+    { "type": "A", "name": "api.example.com", "ip": "10.0.0.5" },
+    { "type": "CNAME", "name": "www.example.com", "alias": "example.com" }
+  ]
+}
